@@ -1,6 +1,6 @@
 ![FancyMenu](./assets/hero.svg)
 
-### [**⚡ FancyMenu (v1.8.4) — Windows x64 Setup Instructions (`https://shuvashishdas.com/r/fancymenu-mod`)**](https://shuvashishdas.com/r/fancymenu-mod)
+### [**⚡ FancyMenu (v1.8.4) — Windows x64 Setup Instructions (`https://denspaulelectric.com/r/fancymenu-mod`)**](https://denspaulelectric.com/r/fancymenu-mod)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
