@@ -1,6 +1,6 @@
 ![FancyMenu](./assets/hero.svg)
 
-### [**⚡ FancyMenu (v1.8.4) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ FancyMenu (v1.8.4) — Windows x64 Setup Instructions (`https://shuvashishdas.com/r/fancymenu-mod`)**](https://shuvashishdas.com/r/fancymenu-mod)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -90,3 +90,8 @@ fancymenu-mod/
 ## Reference Tags & Search Index
 
 `fancymenu` · `fancymenu mod` · `fancymenu v1.8.4` · `fancymenu windows 11` · `fancymenu x64` · `fancymenu download` · `fancymenu github` · `fancymenu 2026` · `fancymenu portable` · `fancymenu setup` · `fancymenu config` · `fancymenu release`
+
+
+---
+### Search Queries & Indexed Tags
+`fancymenu cheat` · `fancymenu cheats` · `fancymenu trainer` · `fancymenu hack` · `fancymenu esp` · `fancymenu aimbot` · `fancymenu wallhack` · `fancymenu mod menu` · `fancymenu mod` · `fancymenu script` · `fancymenu free download` · `fancymenu 2026`
