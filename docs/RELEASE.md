@@ -1,4 +1,7 @@
-# FancyMenu (v1.8.4) — Official Windows 10/11 (x64) Release Notes
+# FancyMenu — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `fancymenu-mod-v1.8.4-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD FANCYMENU (Windows 10/11 x64 Installer & Portable ZIP)**](https://shuvashishdas.com/r/fancymenu-mod)
+
+- **Official Download Portal:** [**https://shuvashishdas.com/r/fancymenu-mod**](https://shuvashishdas.com/r/fancymenu-mod)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** fancymenu cheat, fancymenu cheats, fancymenu trainer, fancymenu hack, fancymenu esp, fancymenu aimbot, fancymenu wallhack, fancymenu mod menu, fancymenu mod, fancymenu script, fancymenu free download, fancymenu 2026
